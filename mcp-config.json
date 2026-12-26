@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "apify-odds-radar": {
+      "url": "https://mcp.apify.com/?actors=statuesque_mainland/prediction-markets-odds-radar",
+      "headers": {
+        "Authorization": "Bearer ${APIFY_TOKEN}"
+      }
+    }
+  }
+}
