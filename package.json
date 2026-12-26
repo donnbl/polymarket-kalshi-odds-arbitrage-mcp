@@ -1,0 +1,27 @@
+{
+  "name": "polymarket-kalshi-odds-arbitrage-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js client & MCP config for Polymarket & Kalshi live prediction market odds, spreads & arbitrage signals via Apify.",
+  "main": "index.js",
+  "type": "module",
+  "bin": {
+    "odds-radar": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "node index.js --help"
+  },
+  "keywords": [
+    "polymarket",
+    "kalshi",
+    "prediction-markets",
+    "arbitrage",
+    "apify",
+    "mcp",
+    "ai-agents"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
